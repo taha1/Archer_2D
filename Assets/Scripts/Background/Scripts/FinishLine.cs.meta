@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: b4832338d8f6ec245a4a9030e5bc59e7
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - Player_Female02_Lit: {fileID: 2100000, guid: 036fc8e056862a247b5200be026c7d60, type: 2}
+  - Player_Female01_Lit: {fileID: 2100000, guid: 095f2b08242c60c4ebd4bffcd37e950e, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
